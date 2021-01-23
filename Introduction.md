@@ -1,0 +1,1 @@
+Welcome to the wiki for Arkavidia Monopoly Backend. This is an overview of how the API works, especially for the websocket API. This wiki will explain about how can you use the Socket.io websocket API to actually simulate the game. Currently, it is not in a perfect state and will be improved day by day.
